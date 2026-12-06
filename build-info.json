@@ -1,9 +1,9 @@
 {
  "_": "python tools/build_site.py가 만든다 (손으로 고치지 않는다). python tools/build_site.py --check 폴더가 지금 원본과 견준다.",
- "fingerprint": "dc929b222d7998b94a7a31105ac440a563be4aea7ce925be608526084078a65c",
+ "fingerprint": "7a5596d97b028c1170795ec56b939cbffb235338078c99354052e431d3a74ba2",
  "info": {
-  "commit": "e8980342aad8dd163c3d3b09565fad939745bb85",
-  "dirty": false,
+  "commit": "1f03d33a9c55d3f6034d0d022d909ae6ece63ffc",
+  "dirty": true,
   "pages": 277
  },
  "inputs": {
@@ -136,8 +136,8 @@
    "assets/site/overlay_before-ja.webp": "a52cf0dbf9fff713",
    "assets/site/overlay_before.png": "24664215f4b3da3a",
    "assets/site/overlay_before.webp": "f70ac7eaf080734e",
-   "docs/privacy_policy_draft.en.md": "d56e91fc8afb3855",
-   "docs/privacy_policy_draft.ko.md": "1fce4c0759a7a155",
+   "docs/privacy_policy_draft.en.md": "1b9a05e57ee8f6cf",
+   "docs/privacy_policy_draft.ko.md": "ad2161e6d01448fe",
    "docs/refund_policy_draft.en.md": "3d1d56ceb4ecc7fe",
    "docs/refund_policy_draft.ko.md": "4558030fae7b40ba",
    "docs/site.css": "e2f032c523089b25",
@@ -185,7 +185,7 @@
    "templates/site/plan.html": "0e9614d61f35c3f0",
    "templates/site/plans.html": "bf533cdf4f4a2a76",
    "tools/build_fonts.py": "ea7b7329ccf37e6a",
-   "tools/build_site.py": "b0539e5f2f002f3b",
+   "tools/build_site.py": "012a108fc88d45c7",
    "usage_card.py": "102c819def023ebc",
    "usage_view.py": "da6c4029bf04e58d"
   },
